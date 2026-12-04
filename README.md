@@ -1,4 +1,4 @@
-# VideoTube Backend API
+# YouBute Backend API
 
 A production-ready, scalable RESTful backend for a video-hosting and social streaming platform built with Node.js, Express, and MongoDB. Designed around modular MVC architecture, standardized API contracts, and minimal external dependencies.
 
